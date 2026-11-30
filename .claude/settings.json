@@ -7,7 +7,11 @@
       "mcp__freee__freee_api_get",
       "mcp__freee__freee_api_bulk_get",
       "mcp__freee__freee_api_put",
-      "mcp__freee__freee_api_post"
+      "mcp__freee__freee_api_post",
+      "mcp__freee__freee_api_bulk_write",
+      "mcp__freee__freee_api_patch",
+      "mcp__freee__freee_current_user",
+      "mcp__freee__freee_server_info"
     ]
   }
 }
